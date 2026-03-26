@@ -1,8 +1,8 @@
-PWD /home/jmartin/Documentos/2026/CV_LaTeX
+PWD /home/jmartin/Documentos/2026/CV_LaTeX/Data
 INPUT /usr/local/texlive/2024/texmf.cnf
 INPUT /usr/local/texlive/2024/texmf-dist/web2c/texmf.cnf
 INPUT /usr/local/texlive/2024/texmf-var/web2c/pdftex/pdflatex.fmt
-INPUT /home/jmartin/Documentos/2026/CV_LaTeX/cv_espanol.tex
+INPUT /home/jmartin/Documentos/2026/CV_LaTeX/Data/cv_espanol.tex
 OUTPUT cv_espanol.log
 INPUT /usr/local/texlive/2024/texmf-dist/tex/latex/base/article.cls
 INPUT /usr/local/texlive/2024/texmf-dist/tex/latex/base/article.cls
