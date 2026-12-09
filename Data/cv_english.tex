@@ -2,6 +2,8 @@
 
 % Essential packages
 \usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
 \usepackage[english]{babel}
 \usepackage[left=1.5cm, right=1.5cm, top=2cm, bottom=2cm]{geometry}
 \usepackage{titlesec}
@@ -15,7 +17,11 @@
     linkcolor=blue,
     filecolor=magenta,      
     urlcolor=blue,
-    pdftitle={CV Juan Martin Humoller},
+    unicode=true,
+    pdftitle={Curriculum Vitae — Juan Martín Hümöller},
+    pdfauthor={Juan Martín Hümöller},
+    pdfsubject={Curriculum Vitae},
+    pdflang={en},
 }
 
 % Section formatting
@@ -24,169 +30,248 @@
 
 % Remove paragraph indentation
 \setlength{\parindent}{0pt}
+\setlength{\emergencystretch}{1em}
+
+% Links in the same font as the text
+\urlstyle{same}
+
+% Siglas que no se cortan / acronyms not hyphenated
+\hyphenation{CONICET INFIQC FAMAF}
 
 \begin{document}
 
 % --- HEADER ---
 \begin{center}
     {\LARGE \textbf{JUAN MARTÍN HÜMÖLLER}} \\ \vspace{4pt}
-    Córdoba, Argentina \\
-    +54 9 3564 603921 | \href{mailto:jmartinhumoller@unc.edu.ar}{jmartinhumoller@unc.edu.ar} \\
+    Córdoba, Argentina · +54 9 3564 603921 · \href{mailto:jmartinhumoller@unc.edu.ar}{jmartinhumoller@unc.edu.ar} \\
     \vspace{2pt}
-    \href{https://www.linkedin.com/in/jmartinhumoller}{LinkedIn} | \href{https://github.com/martinhumo}{GitHub}
+    \href{https://www.linkedin.com/in/jmartinhumoller}{linkedin.com/in/jmartinhumoller} · \href{https://github.com/martinhumo}{github.com/martinhumo}
 \end{center}
 
 % --- PROFESSIONAL PROFILE ---
 \section{Professional Profile}
-Aeronautical Engineer and PhD in Materials Science with a strong computational background built through high-performance physical simulations. Extensive experience in scientific Python, HPC computing, time-series analysis, and data processing, developed throughout a computationally focused PhD. Currently transitioning into Data Science and Machine Learning, with a focus on the energy transition and system modeling.
+Aeronautical Engineer and PhD in Materials Science, with experience in computational simulation, scientific programming in Python and data analysis. Doctoral thesis on phase-change materials for thermal storage, and participation in a consultancy on energy and climate change adaptation. Training in data science and machine learning, and experience in university teaching and in industry. Interested in programming, engineering and the use of data, machine learning and artificial intelligence applied to the energy and environmental sectors.
 
-% --- TECHNICAL SKILLS ---
-\section{Technical Skills}
+% --- TECHNICAL AND COMPUTER SKILLS ---
+\section{Technical and Computer Skills}
 \begin{itemize}[leftmargin=*, noitemsep]
-    \item \textbf{Programming Languages:} Python, SQL, Fortran, Bash, MatLab, SciLab
-    \item \textbf{Data Science \& Python Ecosystem:} Pandas, NumPy, xarray, netCDF, GeoTIFF, Signal Processing (FFT)
-    \item \textbf{Spatial Analysis \& Energy Modeling:} GeoPandas, Cartopy, Rasterio, PyPSA, Atlite, Linopy, NetworkX, Pyshed
-    \item \textbf{Simulation \& HPC:} Linux/Ubuntu Environments, HPC (High Performance Computing) Clusters, LAMMPS, GROMACS
-    \item \textbf{Tools \& Version Control:} Git / GitHub, Power BI
-    \item \textbf{Design \& Engineering:} Solidworks, AutoCAD, CATIA V5, FreeCAD
+    \item \textbf{Programming languages:} Python, Bash, Fortran, SQL, MatLab, SciLab
+    \item \textbf{Scientific Python and data science:} NumPy, SciPy, Pandas, Matplotlib, seaborn, scikit-learn, XGBoost, spaCy, LightFM, signal processing (FFT)
+    \item \textbf{Spatial analysis and energy modelling:} GeoPandas, Rasterio (GeoTIFF), Cartopy, pysheds, NetworkX, PyPSA, Atlite
+    \item \textbf{Simulation and HPC:} LAMMPS, GROMACS, OVITO, Linux, HPC clusters (UNC Supercómputo, CCAD)
+    \item \textbf{Tools:} Git / GitHub, Power BI, Moodle, Word, Excel
+    \item \textbf{Design and engineering (CAD):} SolidWorks, AutoCAD, CATIA V5, FreeCAD
 \end{itemize}
 
 % --- LANGUAGES ---
 \section{Languages}
-\textbf{Spanish} (Native) \textbar{} \textbf{English} (B2) \textbar{} \textbf{French} (A1) \textbar{} \textbf{Portuguese} (A1) \textbar{} \textbf{Italian} (A1)
+Spanish (Native) · English (B2) · Portuguese (A1) · Italian (A1) · French (A1) \\
+Passed the English examination required by the Doctorate in Materials Science (2023).
 
 % --- EDUCATION ---
 \section{Education}
 \begin{itemize}[leftmargin=*]
-    \item \textbf{Diploma in Data Science \& Machine Learning} \hfill 2023 \\
-    ICARO Civil Association and FCEFyN (National University of Córdoba - UNC). 250 hours.
-    
-    \item \textbf{PhD in Materials Science} \hfill Completed in December 2025 \\
-    CONICET (INFIQC-UNC). Study of smart phase-change materials through simulations. Thermal properties of liquid crystals for thermal energy storage purposes. Start year: 2019.
-    
-    \item \textbf{Aeronautical Engineer} \hfill 2017 \\
-    National University of Córdoba (UNC) – FCEFyN. GPA: 7.4/10. Start year: 2010.
-    
-    \item \textbf{Mid-Level Mechanical Technician} \hfill 2009 \\
-    IPEM N°50 Ing. Emilio F. Olmos – San Francisco.
+    \item \textbf{PhD in Materials Science (Doctor en Ciencia de Materiales)} \hfill 2019 – Dec 2025 \\
+    Universidad Nacional de Córdoba (FCQ/FAMAF). CONICET doctoral fellowship at INFIQC (CONICET-UNC), RESOL-2019-1537-APN-DIR\#CONICET. Grade: 10 (sobresaliente, outstanding). \\
+    Thesis: \textit{Estudio de los cambios termodinámicos asociados a las transiciones de fase y mesofases en cristales líquidos mediante simulación molecular} [Study of the thermodynamic changes associated with phase transitions and mesophases in liquid crystals through molecular simulation]. \\
+    Supervisor: Dr. Oscar A. Oviedo. Co-supervisor: Dr. C. Ramiro Rodríguez. \\
+    Topic: study of smart phase-change materials through simulations; thermal properties of liquid crystals for thermal storage.
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Molecular dynamics simulations at two levels of resolution: a coarse-grained model in LAMMPS and a united-atom model of the cyanobiphenyl series (nCB) in GROMACS, run on UNC Supercómputo (CCAD).
+        \item Own implementation and validation, in Python (NumPy, SciPy, OVITO), of the two-phase thermodynamic (2PT) model, to decompose the density of states into translational, rotational and vibrational contributions.
+        \item Validation of the united-atom model against the experimental self-diffusion coefficient.
+    \end{itemize}
+
+    \item \textbf{Diplomatura Universitaria de Formación Continua en Data Science \& Machine Learning (university continuing-education certificate programme)} \hfill 2023 \\
+    ICARO Asociación Civil and Secretaría de Extensión, FCEFyN (UNC). Online. Workload: 250 hours. (Resolution: RD-2025-149-E-UNC-DEC\#FCEFYN). \\
+    Final project: anime recommender system with LightFM. \\
+    Practical assignments: supervised classification (KNN, decision trees, random forest) and natural language processing (spaCy, BERTopic, XGBoost).
+
+    \item \textbf{Aeronautical Engineer (Ingeniero Aeronáutico)} \hfill 2010 – 2017 \\
+    Universidad Nacional de Córdoba – FCEFyN. Grade average: 7.4/10 (including failed exams). \\
+    Final degree project: \textit{Cosecha de energía a partir de inestabilidades aeroelásticas} [Energy harvesting from aeroelastic instabilities].
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Electro-aeroelastic model of a multifunctional wing as an energy harvester: cantilever beam with piezoelectric layers and a thin aerofoil at the free end. Equations derived with an energy-based approach (Lagrange's equations).
+        \item Nonlinear, unsteady aerodynamic loads computed with an ad hoc version of the vortex lattice method, adapted in Fortran from an existing code. Numerical integration in the time domain with Hamming's predictor-corrector method.
+        \item Computation of the flutter speed of the aeroelastic and electro-aeroelastic models, and of the harvested current, voltage and power as a function of the resistive load.
+    \end{itemize}
+
+    \item \textbf{Bachiller Técnico Especialidad Mecánica (technical secondary school diploma, mechanical specialisation)} \hfill 2009 \\
+    IPEM N° 50 Ing. Emilio F. Olmos – San Francisco.
 \end{itemize}
 
 % --- PROFESSIONAL EXPERIENCE ---
 \section{Professional Experience}
 \begin{itemize}[leftmargin=*]
-    \item \textbf{Assistant Professor} \hfill Mar 2020 – Mar 2023 ; Mar 2024 – Mar 2025 \\
-    Department of Theoretical and Computational Chemistry (FCQ-UNC).
-    
-    \item \textbf{Energy and Climate Change Adaptation Consultant} \hfill Jan 2022 – Jul 2022 \\
-    National Directorate of Climate Change (MAyDS). Project ARG 19003: PNACC.
-    \begin{itemize}[leftmargin=*, label={--}, noitemsep]
-        \item Identified information gaps and priority axes for the development of the National Action Plan on Energy and Climate Change.
-        \item Analyzed data and translated complex environmental variables into strategic metrics for decision-making.
-        \item Coordinated research tasks alongside multidisciplinary teams.
+    \item \textbf{Co-teacher and co-developer, university extension course ``Introducción a la programación orientada a la química en Python'' [Introduction to chemistry-oriented programming in Python]} \hfill 2024 – 2025 \\
+    Facultad de Ciencias Químicas (UNC). 50-hour course (RD-2025-78-E-UNC-DEC\#FCQ).
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Design of the course syllabus and content, together with the teaching team.
+        \item Preparation of materials: notebooks, exercises and presentations.
+        \item Teaching classes, marking assignments and assessing students.
+        \item Two editions (2024 and 2025), with about 120 students in total.
     \end{itemize}
-    
-    \item \textbf{Internal Works Inspector} \hfill May 2018 – Jul 2019 \\
-    Ecogas (Central Region Gas Distributor). Verified gas infrastructure according to current regulations (NAG200).
-    
-    \item \textbf{Industrial Mechanical Designer} \hfill Dec 2017 – May 2018 \\
-    Texon SPI. Preliminary and detailed engineering for heavy industry (CATIA V5).
-    
-    \item \textbf{Science Interpretation Center Guide} \hfill Aug 2017 – May 2018 \\
-    La Plaza Cielo y Tierra (Córdoba-UNC). Scholar Guide.
-    
-    \item \textbf{Supervised Professional Practice} \hfill Aug 2014 – Nov 2014 \\
-    Fábrica Argentina de Aviones SA (FAdeA). Engines and rotables process engineering area.
+
+    \item \textbf{Profesor Asistente} (auxiliary teaching staff category), part-time (dedicación simple) \\
+    Dpto. de Química Teórica y Computacional (FCQ-UNC)
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Mar 2024 – Mar 2025 · Physics II. Preparation of online assessments in Moodle, management of the forums, uploading of assessment material and organisation of the theoretical content in the virtual classroom.
+        \item Mar 2020 – Mar 2023 · Physics I (practical part), common foundation cycle of the FCQ degree programmes. Teaching practical classes, assessing students' progress during the semester and taking part in marking exams.
+    \end{itemize}
+
+    \item \textbf{Consultancy on Energy and Climate Change Adaptation} \hfill Jan 2022 – Jul 2022 \\
+    Dirección Nacional de Cambio Climático (MAyDS) · Project ARG 19003: PNACC. Participation as a member of the research group.
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Identification of information gaps and priority areas to be developed for the preparation of the National Action Plan on Energy and Climate Change.
+        \item Exhaustive search for other countries' climate change adaptation plans and review of the IPCC definition of climate change.
+        \item Analysis of a database of climate events and their impact on the country's energy infrastructure.
+        \item Participation in working meetings to align objectives.
+        \item Part of the work was published in \textit{Bitácora Digital} (2025); see Publications.
+    \end{itemize}
+
+    \item \textbf{Internal gas installations inspector (Inspector de Obras internas)} \hfill May 2018 – Jul 2019 \\
+    Ecogas (Distribuidora de gas del centro)
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item On-site inspection of internal residential gas installations under current regulations (NAG200), working individually, checking the work done by licensed installers.
+        \item Review of drawings and technical documentation; approval or rejection of service authorisations.
+        \item Advising licensed installers on how to correct rejections.
+    \end{itemize}
+
+    \item \textbf{Industrial Mechanical Designer (Proyectista Mecánico Industrial)} \hfill Dec 2017 – May 2018 \\
+    Texon SPI
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Design in CATIA V5 of plants, hoppers, conveyor belts, lifting gantries and skids, mainly for the oil and cement industries (preliminary and detailed engineering).
+        \item Preparation of 3D models, fabrication drawings and bills of materials; collaboration on calculation reports.
+        \item Work in a team of three (supervisor and two designers).
+    \end{itemize}
+
+    \item \textbf{Guide, student grant holder (Becario guía)} \hfill Sep 2017 – Feb 2018 \\
+    Centro de Interpretación Científica La Plaza Cielo y Tierra (Córdoba-UNC). Programme ``Becas para Guías del Centro de Interpretación Científica – C.I.C.'' (Decreto N° 000824/17).
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Guiding visits by schools and the general public, explaining the exhibits.
+        \item Creation of activities and content.
+    \end{itemize}
+
+    \item \textbf{Supervised professional internship (Práctica profesional supervisada)} \hfill Aug 2014 – Nov 2014 \\
+    Fábrica Argentina de Aviones SA (FAdeA) · Engine and rotables process engineering area. Mandatory internship of the Aeronautical Engineering degree (FCEFyN-UNC).
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Work on various components; among them, participation with FAdeA staff in preparing the maintenance plan for an artificial horizon (avionics instrument), approved by the aviation authority (DIGAMC).
+        \item Submission of a written final report.
+    \end{itemize}
+\end{itemize}
+
+% --- PERSONAL PROJECTS ---
+\section{Personal Projects}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Argentina's 500 kV transmission network as a graph} \hfill Aug 2026 – ongoing \\
+    Personal practice project in Python (NetworkX, GeoPandas, pandas, matplotlib), with public data from the PyPSA-AR project.
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Construction of the network as a graph, visualisation on the map of Argentina and node degree distribution.
+        \item Ongoing: preparation of the network for modelling with PyPSA.
+    \end{itemize}
+
+    \item \textbf{Hydrological analysis of the Suquía River basin (Córdoba)} \hfill Jun 2026 – Jul 2026 \\
+    Personal project in Python (pysheds, rasterio, cartopy), started as an application of what was learned in the open course \textit{Data Science for Energy System Modelling}.
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Processing of a Copernicus GLO-30 (30 m) digital elevation model: raster conditioning, flow directions (D8), flow accumulation, drainage network, sub-basins and profile of the longest drainage path.
+        \item Resolving the artefacts caused by the San Roque reservoir: detection of the water surface, exclusion from the drainage network and topological treatment of its contributing catchment.
+        \item Comparison of the results with those of INA.
+        \item Code in a public GitHub repository and dissemination of the process in a series of three LinkedIn posts.
+    \end{itemize}
+
+    \item \textbf{DoS: Python implementation of the two-phase thermodynamic (2PT) model} \hfill 2023 – 2025 \\
+    Code developed during the PhD to compute the density of states and thermodynamic properties from LAMMPS and GROMACS molecular dynamics trajectories. Public GitHub repository. Method used in \textit{J. Chem. Theory Comput.} (2025).
 \end{itemize}
 
 % --- PUBLICATIONS ---
 \section{Publications}
-\begin{itemize}[leftmargin=*]
-\item Oviedo, O. A.; Guido, R. E.; Hümöller, J. M. Planificación energética resiliente frente al cambio climático. Un aporte al ODS 7. \textit{BITÁCORA DIGITAL} (FCQ-UNC). 2025 vol.12 n°16. \href{https://revistas.unc.edu.ar/index.php/Bitacora}{[Journal Link]}. \textit{(Popular Science Article)}.
-\item Hümöller, Juan M.; Oviedo, Oscar A. Exploring Liquid Crystal Properties through the Two-Phase Thermodynamic Model: Structural, Dynamic, and Thermodynamic Properties. \textit{JOURNAL OF CHEMICAL THEORY AND COMPUTATION}. 2025 vol.21 n°5. p2219 - 2234. \href{https://pubs.acs.org/doi/10.1021/acs.jctc.4c01350}{[Article Link]}.
-\item Gavilán-Arriazu, E. M.; Hümöller, J. M.; Pinto, O. A.; López De Mishima, B. A.; Leiva, E. P. M.; Oviedo, O. A. Fractional and integer stages of lithium ion–graphite systems: the role of electrostatic and elastic contributions. \textit{PHYSICAL CHEMISTRY CHEMICAL PHYSICS}. 2020 vol.22 n°28. p16174 - 16183. \href{https://pubs.rsc.org/en/content/articlelanding/2020/cp/d0cp01886d}{[Article Link]}.
-\item José E. Stuardi; Emmanuel Beltramo; Santiago Ribero; Sergio Preidikman; Juan M. Hümöller. Modelo electromecánico de un cosechador aeroelástico de energía. \textit{REVISTA DE LA FACULTAD DE CIENCIAS EXACTAS, FÍSICAS Y NATURALES}. 2018 vol.5 n°2. p53 - 61. \href{https://revistas.unc.edu.ar/index.php/FCEFyN/article/view/19668}{[Article Link]}.
-\item Santiago Ribero; Juan M. Hümöller; Emmanuel Beltramo; José E. Stuardi; Sergio Preidikman. Cosecha de Energía a Partir de la Inestabilidad Aeroelástica Flutter. \textit{MECANICA COMPUTACIONAL}. 2017 vol.XXXV n°26. p1455 - 1470. \href{https://sedici.unlp.edu.ar/handle/10915/103871}{[Article Link]}.
+\begin{itemize}[leftmargin=*, noitemsep]
+    \item Oviedo, O. A.; Guido, R. E.; \textbf{Hümöller, J. M.} (2025). Planificación energética resiliente frente al cambio climático. Un aporte al ODS 7. \textit{Bitácora Digital} (FCQ-UNC), 12(16). Popular science article. \url{https://revistas.unc.edu.ar/index.php/Bitacora/article/view/51910}
+    \item \textbf{Hümöller, J. M.}; Oviedo, O. A. (2025). Exploring Liquid Crystal Properties through the Two-Phase Thermodynamic Model: Structural, Dynamic, and Thermodynamic Properties. \textit{Journal of Chemical Theory and Computation}, 21(5), 2219–2234. \url{https://doi.org/10.1021/acs.jctc.4c01350}
+    \item Gavilán-Arriazu, E. M.; \textbf{Hümöller, J. M.}; Pinto, O. A.; López de Mishima, B. A.; Leiva, E. P. M.; Oviedo, O. A. (2020). Fractional and integer stages of lithium ion–graphite systems: the role of electrostatic and elastic contributions. \textit{Physical Chemistry Chemical Physics}, 22(28), 16174–16183. \url{https://doi.org/10.1039/d0cp01886d}
+    \item Stuardi, J. E.; Beltramo, E.; Ribero, S.; Preidikman, S.; \textbf{Hümöller, J. M.} (2018). Modelo electromecánico de un cosechador aeroelástico de energía. \textit{Revista de la Facultad de Ciencias Exactas, Físicas y Naturales}, 5(2), 53–61. \url{https://revistas.unc.edu.ar/index.php/FCEFyN/article/view/19668}
+    \item Ribero, S.; \textbf{Hümöller, J. M.}; Beltramo, E.; Stuardi, J. E.; Preidikman, S. (2017). Cosecha de Energía a Partir de la Inestabilidad Aeroelástica Flutter. \textit{Mecánica Computacional}, XXXV(26), 1455–1470. \url{https://sedici.unlp.edu.ar/handle/10915/103871}
 \end{itemize}
 
-% --- CONGRESSES & OTHER ACADEMIC ACTIVITIES ---
-\section{Congresses \& Other Academic Activities}
+% --- CONFERENCES AND OTHER ACADEMIC ACTIVITIES ---
+\section{Conferences and Other Academic Activities}
 \begin{itemize}[leftmargin=*, noitemsep]
-    \item Tutor in the ''Undergraduate Student Scientific Training Program'' at FCQ-UNC (2024-2025).
-    \item Peer Reviewer for scientific articles (Energy Storage Systems Section). ASADES, AVERMA/ERMA journals (2023-2024).
-    \item Speaker: ``Computational design of liquid crystals for thermal storage''. INFIQC, FAMAF (Apr 2023).
-    \item Poster: ``Dynamic and entropic exchanges in the isotropic to nematic liquid transition through molecular dynamics simulations''. I Symposium on Multiscale Modeling for Biosciences and Nanomaterials (Nov 2022).
+    \item Tutor in the ``Programa de Formación Científica para Estudiantes de Grado'' [Undergraduate Scientific Training Programme] of FCQ-UNC. Project ``Introducción a la Química Computacional, Python y Dinámica Molecular'' [Introduction to Computational Chemistry, Python and Molecular Dynamics], Departamento de Química Teórica y Computacional. 2024 – 2025.
+    \item Reviewer of scientific papers for the Reunión de Trabajo of the Asociación Argentina de Energías Renovables y Ambiente (ASADES), section 9: Energy Storage Systems; AVERMA/ERMA journals. 2023 – 2024.
+    \item Speaker in the INFIQC seminar series: ``Diseño computacional de cristales líquidos para almacenamiento térmico'' [Computational design of liquid crystals for thermal storage]. FAMAF auditorium. Apr 2023.
+    \item Poster presentation: ``Intercambios dinámicos y entrópicos en la transición líquido isotrópico a nemático mediante simulaciones de dinámica molecular'' [Dynamic and entropic exchanges in the isotropic liquid to nematic transition through molecular dynamics simulations]. I Simposio de Modelado Multiescala para Biociencias y Nanomateriales en Argentina (online). Nov 2022.
 \end{itemize}
 
-% --- OUTREACH ---
-\section{Outreach \& Extension}
+% --- UNIVERSITY OUTREACH (EXTENSIÓN) ---
+\section{University Outreach (Extensión)}
 \begin{itemize}[leftmargin=*, noitemsep]
-    \item Co-teacher and co-developer of the extension course ``Introduction to chemistry-oriented programming in Python'' (50 hrs), FCQ. 2024 and 2025 editions. Approx. 120 students in total.
-    \item Speaker at the ``DivulgandoConCiencia'' event, 2023 and 2024 editions (FCQ).
-    \item Participant in the ``Eureka! questions to our scientists'' project (FCQ Articulation Program, 2019).
-    \item Scholar at the ``Past and present of technology in Córdoba'' exhibition (FCEFyN, 2015).
-    \item Participant in the ``Students for the right to education'' university program (UNC, 2013-2014).
+    \item Speaker at the ``DivulgandoConCiencia'' event, FCQ-UNC. 2023 and 2024 editions (July).
+    \item Participant (invited researcher) in the project ``Eureka! Preguntas a nuestros científicos'' [Eureka! Questions to our scientists], Programa de Articulación of FCQ-UNC. Sep–Oct 2019 (RHCD-2021-375-E-UNC-DEC\#FCQ).
+    \item Student grant holder at the exhibition ``Pasado y presente de la tecnología en Córdoba'' [Past and present of technology in Córdoba], FCEFyN-UNC. Aug–Nov 2015 (RHCD 619/2015).
+    \item Participant in the university extension programme ``Estudiantes por el derecho a la educación'' [Students for the right to education], UNC. 2013 – 2014.
 \end{itemize}
 
 % --- POSTGRADUATE COURSES ---
 \section{Postgraduate Courses}
 \begin{itemize}[leftmargin=*, noitemsep]
-    \item Introduction to applied artificial intelligence (50 hrs). EXTENSIÓN-UNC. 10/10. (Mar-May 2025).
-    \item Quantum mechanical methods based on density functional theory. (40 hrs). DQTC FCQ-UNC. 9/10. (Dec 2022).
-    \item Academic oral skills development in English (40 hrs). UNRC. 8.5/10. (Aug-Sep 2022).
-    \item Scientific and Academic Text Writing (20 hrs). Postgraduate FCQ-UNC. 10/10. (Sep 2022).
-    \item Advances in macro and nanostructured polymeric materials (40 hrs). FCQ-UNC. 10/10. (Aug 2022).
-    \item Classical thermodynamics (160 hrs). DQIAQF-UBA. 8/10. (Aug-Dec 2020).
-    \item Introduction to materials (90 hrs). FCQ/FAMAF-UNC. 7.5/10. (Jun-Nov 2020).
-    \item Computational simulations in condensed matter systems (40 hrs). FCQ-UNC. 9.5/10. (Dec 2019).
+    \item \textit{Introducción a la inteligencia artificial aplicada} [Introduction to applied artificial intelligence] (50 h). Extensión UNC. Passed with 10/10. Mar–May 2025.
+    \item \textit{Métodos mecanocuánticos basados en la teoría del funcional de la densidad electrónica. Aplicación a sistemas nanoestructurados} [Quantum-mechanical methods based on electron density functional theory. Application to nanostructured systems] (40 h). DQTC, FCQ-UNC. Passed with 9/10. Dec 2022.
+    \item \textit{Desarrollo de habilidades de oralidad académica en inglés} [Development of academic speaking skills in English] (40 h). Postgraduate, Facultad de Ciencias Humanas, UNRC. Passed with 8.5/10. Aug–Sep 2022.
+    \item \textit{Redacción de textos científicos y académicos} [Writing scientific and academic texts] (20 h). Postgraduate, FCQ-UNC. Passed with 10/10. Sep 2022.
+    \item \textit{Avances en materiales poliméricos macro y nanoestructurados} [Advances in macro- and nanostructured polymeric materials] (40 h). Departamento de Química Orgánica, FCQ-UNC. Passed with 10/10. Aug 2022.
+    \item \textit{Termodinámica clásica} [Classical thermodynamics] (160 h). DQIAQF-UBA. Passed with 8/10. Aug–Dec 2020.
+    \item \textit{Introducción a los materiales} [Introduction to materials] (90 h). Doctorado en Ciencia de Materiales, FCQ/FAMAF-UNC. Passed with 7.5/10. Jun–Nov 2020.
+    \item \textit{Simulaciones computacionales en sistemas de materia condensada desde materiales a sistemas biológicos} [Computational simulations in condensed matter systems, from materials to biological systems] (40 h). DQTC, FCQ-UNC. Passed with 9.5/10. Dec 2019.
 \end{itemize}
 
 % --- COURSE ATTENDANCE ---
 \section{Course Attendance}
 \begin{itemize}[leftmargin=*, noitemsep]
-    \item \textbf{Data Science for Energy System Modelling (Ongoing).} TU Berlin. Focus on system optimization and PyPSA/Atlite ecosystem.
-    \item Machine Learning: Applied to Python and Data Science. Udemy (Jul 2024).
-    \item Data visualization with Power BI simplified. Udemy (Jul 2024).
-    \item Spatial analysis \& geospatial Data Science in Python. Udemy (May 2024).
-    \item Master Python with NumPy for Data Science \& Machine Learning. Udemy (Mar 2024).
-    \item Auscultating neural networks with Python. Quantum Computing UNAL (Feb 2024).
-    \item Intro to SQL. Kaggle (Jan 2024).
-    \item Boot camp ``Machine Learning for Materials (ML4M)''. NUMBR (Aug 2023).
-    \item Risk management for energy infrastructure. OLADE (Apr 2022).
-    \item Quantum Mechanics. University of Colorado via Coursera (Feb 2022).
-    \item MOOC ``Introduction to the Use of Remote Laboratories in Education''. APFA (Dec 2021).
-    \item Fundamentals of Macroscopic and Microscopic Thermodynamics. Univ. of Colorado via Coursera (Nov 2021).
-    \item Programming for Everybody. University of Michigan via Coursera (2020).
-    \item C.P.R. and First Aid. CONICET (Dec 2019).
-    \item Vocational student in ``Computational Methods''. FCQ-UNC (Aug-Nov 2019).
-    \item Comprehensive Course in Solar Energy. Greentech Renewable Energy (2018).
-    \item Entrepreneurial Behavior Development Workshop. EMPRETEC Foundation (2017).
-    \item Energy Leaders Training Program. CACME (2017).
-    \item Introduction to design with SolidWorks (2017).
-    \item Online module ``Mini-wind power''. Renewable energy capacity building program (Apr 2016).
-    \item Introductory to Scilab. INTI (Nov 2015).
-    \item Wind turbine manufacturing. 500rpm (2015).
+    \item \textit{Data Science for Energy System Modelling} (open material from TU Berlin). Self-study. 2026 – ongoing.
+    \item \textit{Machine Learning: Aplicado a Python y Data Science} [Machine Learning: Applied to Python and Data Science] (2.5 h). Udemy. Completed. Jul 2024.
+    \item \textit{Data Visualization with Power BI Simplified} (1.5 h). Udemy. Completed. Jul 2024.
+    \item \textit{Spatial Analysis \& Geospatial Data Science in Python} (4.5 h). Udemy. Completed. May 2024.
+    \item \textit{Master Python with NumPy for Data Science \& Machine Learning} (2 h). Udemy. Completed. Mar 2024.
+    \item \textit{Auscultando las redes neuronales con Python}. Quantum Computing UNAL. Completed. Feb 2024.
+    \item \textit{Intro to SQL}. Kaggle. Self-paced course, completed. Jan 2024.
+    \item \textit{Pandas}. Kaggle. Completed. Nov 2023.
+    \item \textit{Machine Learning for Materials (ML4M)}, boot camp. Network for Undergraduate Machine Learning Based Research (NUMBR). Participation. Aug 2023.
+    \item \textit{Gestión de riesgos para la infraestructura energética} [Risk management for energy infrastructure] (90 h). Organización Latinoamericana de Energía (OLADE). Attended. Apr 2022.
+    \item \textit{Quantum Mechanics}. University of Colorado Boulder, via Coursera. Completed. Feb 2022.
+    \item \textit{Introducción al uso de laboratorios remotos en la educación} [Introduction to the use of remote laboratories in education] (MOOC). APFA. With certificate. Dec 2021.
+    \item \textit{Fundamentals of Macroscopic and Microscopic Thermodynamics}. University of Colorado Boulder, via Coursera. Completed. Nov 2021.
+    \item \textit{Programming for Everybody}. University of Michigan, via Coursera. No certificate. 2020.
+    \item \textit{R.C.P. y primeros auxilios} [CPR and first aid]. Taught by CONICET, UNC and UTN staff; organised by CONICET. Dec 2019.
+    \item \textit{Métodos Computacionales} [Computational Methods] (undergraduate course). FCQ-UNC. Non-degree student: attended and passed. Aug–Nov 2019.
+    \item \textit{Curso Integral en Energía Solar} [Comprehensive Solar Energy Course]. Greentech Energía Renovable. 2018.
+    \item \textit{Introducción al diseño con SolidWorks} [Introduction to design with SolidWorks] (6 h). EDC Escuela Digital CAD. Hands-on training, passed. Jul 2017.
+    \item \textit{Programa de Formación de Líderes Energéticos} [Energy Leaders Training Programme]. Comité Argentino del Consejo Mundial de la Energía (CACME). Passed. Jun 2017.
+    \item \textit{Taller de Desarrollo del Comportamiento Emprendedor} [Entrepreneurial Behaviour Development Workshop]. Fundación EMPRETEC. 2017.
+    \item \textit{Mini-eólica} [Small wind power], online module of the Programa de Creación de Capacidades en Energías Renovables [Renewable Energy Capacity Building Programme] (16 h). Passed (APTO). Apr 2016.
+    \item \textit{Introductorio a Scilab} [Introduction to Scilab]. INTI. In person. Nov 2015.
+    \item \textit{Fabricación de aerogeneradores} [Wind turbine manufacturing]. 500rpm. Hands-on, in-person course. 2015.
 \end{itemize}
 
-% --- SEMINARS & TALKS ---
-\section{Seminars \& Talks Attendance}
+% --- SEMINARS AND TALKS ATTENDED ---
+\section{Seminars and Talks Attended}
 \begin{itemize}[leftmargin=*, noitemsep]
-    \item Third Workshop: Final Results of the Roadmap for the Energy Transition (Oct 2022).
-    \item Distributed Generation and Smart Buildings Webinar. CACME-WEC (Nov 2021).
-    \item Education for sustainable development. Ticmas (Nov 2021).
-    \item Rethinking education and communication on renewable energies and environment workshop (Nov 2021).
-    \item Ibero-American Education Conferences. Ticmas (Sep 2021).
-    \item Efficient Domestic Water Heating by Heat Pump. Unsam (Sep 2021).
-    \item Conversatory: Mass Stoves vs. Metal Stoves. AADEH (Sep 2021).
-    \item 1st and 2nd Workshop: Challenges and Opportunities of Teaching Virtualization. SAE-FCQ (Aug 2021).
-    \item Science, innovation, technology. Role in sustained economic growth. INTA CIAP (Aug 2021).
-    \item LAMMPS Virtual Workshop and Symposium. Temple University (Aug 2021).
-    \item Storage as a Driver for Decarbonization. WEC-Chile (Jul 2021).
-    \item The importance of blockchain in the energy industry. WEC-Chile (Jul 2021).
-    \item Webinar: CREATE project: Save energy today and tomorrow (Jun 2020).
-    \item Teacher Training in Gender and Violence Approaches. Micaela Law (Dec 2019).
-    \item Day of ``Metering and grounding''. CADIEC (2019).
-    \item Open Chair of Entrepreneurship - 2017 edition.
-    \item The electricity sector in the Argentine Republic (2014).
+    \item ``Tercer Taller: Resultados finales de la Hoja de Ruta para la Transición Energética'' [Third Workshop: Final results of the Energy Transition Roadmap] (online). Oct 2022.
+    \item Webinar ``Generación Distribuida y Smart Buildings'' [Distributed Generation and Smart Buildings]. CACME-WEC. Nov 2021.
+    \item ``Educación para el desarrollo sostenible'' [Education for sustainable development] (online meeting, 2 h). Ticmas. Nov 2021.
+    \item Workshop ``Repensando la educación y la comunicación de las energías renovables y el ambiente'' [Rethinking education and communication on renewable energy and the environment]. ASADES 2021. Nov 2021.
+    \item Jornadas Iberoamericanas de Educación [Ibero-American Education Conference]. Ticmas. Sep 2021.
+    \item Online seminar ``Calentamiento eficiente de agua sanitaria por bomba de calor en América Latina'' [Efficient domestic hot water heating by heat pump in Latin America]. UNSAM. Sep 2021.
+    \item Discussion session ``Estufas de masa vs. estufas de metal + Conceptos básicos de la leña'' [Masonry stoves vs. metal stoves + Firewood basics]. AADEH. Sep 2021.
+    \item 1st and 2nd Workshop ``Desafíos y oportunidades de la virtualización de la enseñanza'' [Challenges and opportunities of the virtualisation of teaching]. SAE-FCQ. Aug 2021.
+    \item Talk ``Ciencia, innovación, tecnología. ¿Cuál es el rol de cada uno en un proceso de crecimiento económico sostenido?'' [Science, innovation, technology: what is the role of each in a process of sustained economic growth?]. INTA CIAP. Aug 2021.
+    \item LAMMPS Virtual Workshop and Symposium. Temple University. Aug 2021.
+    \item ``Almacenamiento como driver de descarbonización'' [Storage as a driver of decarbonisation]. WEC-Chile. Jul 2021.
+    \item ``La importancia del blockchain en la industria energética'' [The importance of blockchain in the energy industry]. WEC-Chile. Jul 2021.
+    \item Webinar ``CREATE project: Save energy today and tomorrow''. CREATE. Jun 2020.
+    \item Formación docente en Género y Abordaje de Violencias (Ley Micaela) [Teacher training on gender and addressing violence (Micaela Law)]. Campus Virtual UNC (edX). Dec 2019.
+    \item Event ``Metering y puesta a tierra'' [Metering and grounding]. CADIEC. 2019.
+    \item I Jornada Nacional \#UniversidadEmprende [1st National \#UniversidadEmprende Conference]. Facultad de Ciencias Económicas, UNC. Aug 2017.
+    \item ``Cátedra Abierta de Emprendedorismo'' [Open Chair in Entrepreneurship], 2017 edition.
+    \item ``El sector eléctrico en la República Argentina. Análisis del sector eléctrico en la provincia de Córdoba'' [The electricity sector in Argentina. Analysis of the electricity sector in the province of Córdoba], parts 1 and 2. 2014.
 \end{itemize}
-
 \end{document}
