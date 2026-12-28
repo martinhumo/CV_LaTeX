@@ -58,8 +58,8 @@ Aeronautical Engineer and PhD in Materials Science, with experience in computati
     \item \textbf{Programming languages:} Python, Bash, Fortran, SQL, MatLab, SciLab
     \item \textbf{Scientific Python and data science:} NumPy, SciPy, Pandas, Matplotlib, seaborn, scikit-learn, XGBoost, spaCy, LightFM, signal processing (FFT)
     \item \textbf{Spatial analysis and energy modelling:} GeoPandas, Rasterio (GeoTIFF), Cartopy, pysheds, NetworkX, PyPSA, Atlite
-    \item \textbf{Simulation and HPC:} LAMMPS, GROMACS, OVITO, Linux, HPC clusters (UNC Supercómputo, CCAD)
-    \item \textbf{Tools:} Git / GitHub, Power BI, Moodle, Word, Excel
+    \item \textbf{Simulation and HPC:} LAMMPS, GROMACS, OVITO, Linux, SLURM, HPC clusters (UNC Supercómputo, CCAD)
+    \item \textbf{Tools:} Git / GitHub, Power BI, Moodle, Word, Excel, AI-assisted programming (Claude Code)
     \item \textbf{Design and engineering (CAD):} SolidWorks, AutoCAD, CATIA V5, FreeCAD
 \end{itemize}
 
@@ -160,6 +160,34 @@ Passed the English examination required by the Doctorate in Materials Science (2
     \end{itemize}
 \end{itemize}
 
+% --- SOFTWARE PROJECTS BUILT WITH CLAUDE CODE ---
+\section{Software projects built with Claude Code}
+\begin{itemize}[leftmargin=*]
+    \item \textbf{Argentina Vehicle Hunter} \hfill Dec 2026 – ongoing \\
+    Python command-line tool for collecting used-car listings in Argentina, comparing them with the market in USD (MEP rate) and assessing them against the buyer's profile.
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Ingestion, normalisation and storage of the listings in SQLite; queries to REST APIs (DolarAPI, Georef) and an HTML report.
+        \item Python (httpx, pydantic, selectolax, typer); tests with pytest and hypothesis.
+    \end{itemize}
+
+    \item \textbf{Website for comparing energy costs in Argentina} \hfill May 2026 – Jul 2026 \\
+    Compares the cost per useful kWh of heating a home across provinces (electricity, natural gas, bottled gas and firewood), with an interactive map. Runs locally; not published.
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item Python pipeline that collects tariffs and prices, normalises them and exports them as JSON (requests, BeautifulSoup, pdfplumber, Playwright, pandas, DuckDB); tests with pytest.
+        \item Website in Next.js, React and TypeScript.
+    \end{itemize}
+
+    \item \textbf{Application to speed up job searching} \hfill Apr 2026 – May 2026 \\
+    Python application, used through Telegram, for applying to seasonal jobs in France.
+    \begin{itemize}[leftmargin=*, label={--}, noitemsep, topsep=2pt, partopsep=0pt]
+        \item From a screenshot or the text of a job advert, a language model (Groq API) extracts the data and drafts an email in the language of the advert, which can be edited before it is sent via Gmail with the CV attached.
+        \item python-telegram-bot, Gmail API (OAuth), SQLite, Docker and Fly.io; tests with pytest.
+    \end{itemize}
+
+    \item \textbf{Smiles flight search tool} \hfill Apr 2026 – May 2026 \\
+    Monitors prices in air miles, stores the price history and sends alerts via Telegram and email. Python (Selenium), SQLite and scheduled runs with GitHub Actions.
+\end{itemize}
+
 % --- PERSONAL PROJECTS ---
 \section{Personal Projects}
 \begin{itemize}[leftmargin=*]
@@ -178,6 +206,12 @@ Passed the English examination required by the Doctorate in Materials Science (2
         \item Comparison of the results with those of INA.
         \item Code in a public GitHub repository and dissemination of the process in a series of three LinkedIn posts.
     \end{itemize}
+
+    \item \textbf{Prototype chatbot for the Física II [Physics II] course (RAG)} \hfill Nov 2024 \\
+    Answers questions about the organisation of the course based on three course documents and shows the source. Python, Streamlit, Embedchain, OpenAI API and Chroma.
+
+    \item \textbf{OP\_repo: liquid crystal order parameters in Python} \hfill Feb 2024 – Dec 2024 \\
+    Self-written code (NumPy, OVITO) to calculate nematic, smectic and hexatic order, among other structural properties, from LAMMPS trajectories. Used in \textit{J. Chem. Theory Comput.} (2025).
 
     \item \textbf{DoS: Python implementation of the two-phase thermodynamic (2PT) model} \hfill 2023 – 2025 \\
     Code developed during the PhD to compute the density of states and thermodynamic properties from LAMMPS and GROMACS molecular dynamics trajectories. Public GitHub repository. Method used in \textit{J. Chem. Theory Comput.} (2025).
@@ -205,7 +239,7 @@ Passed the English examination required by the Doctorate in Materials Science (2
 % --- UNIVERSITY OUTREACH (EXTENSIÓN) ---
 \section{University Outreach (Extensión)}
 \begin{itemize}[leftmargin=*, noitemsep]
-    \item Speaker at the ``DivulgandoConCiencia'' event, FCQ-UNC. 2023 and 2024 editions (July).
+    \item Speaker at the ``DivulgandoConCiencia'' event, FCQ-UNC. 2023 and 2024 editions (July). Outreach notebook with a LAMMPS simulation of argon, in Google Colab.
     \item Participant (invited researcher) in the project ``Eureka! Preguntas a nuestros científicos'' [Eureka! Questions to our scientists], Programa de Articulación of FCQ-UNC. Sep–Oct 2019 (RHCD-2021-375-E-UNC-DEC\#FCQ).
     \item Student grant holder at the exhibition ``Pasado y presente de la tecnología en Córdoba'' [Past and present of technology in Córdoba], FCEFyN-UNC. Aug–Nov 2015 (RHCD 619/2015).
     \item Participant in the university extension programme ``Estudiantes por el derecho a la educación'' [Students for the right to education], UNC. 2013 – 2014.
